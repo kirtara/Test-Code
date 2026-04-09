@@ -2,7 +2,7 @@ import pandas as pd
 
 # Create data
 data = {
-    "name": ["Alice", "Bob", "Charlie"],
+    "name": ["Alice", "Bob", "Charlie","Rob"],
     "age": [25, 30, 35],
     "salary": [50000, 60000, 70000]
 }
